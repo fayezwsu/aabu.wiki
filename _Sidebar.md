@@ -1,1 +1,1 @@
-# [Website](khazalah.xyz)
+# [Website](http://khazalah.xyz)
